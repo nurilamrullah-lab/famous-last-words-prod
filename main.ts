@@ -1,6 +1,7 @@
 // Famous Last Words Before Prod Breaks — make.fun entry.
 // Writes one line an AI coding agent drops right before it breaks
 // production (1-140 UTF-8 chars) to entry.txt.
+// Rebuilt 2026-12-09 after the competition opened (12:30 WIB).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
